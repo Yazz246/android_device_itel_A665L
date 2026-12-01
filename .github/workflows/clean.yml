@@ -1,0 +1,67 @@
+name: Fix Device Tree (A665L)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix-device:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Device Tree
+        uses: actions/checkout@v4
+
+      - name: Patch device.mk & BoardConfig.mk
+        run: |
+          python3 - << 'EOF'
+          with open("device.mk", "r") as f:
+              s = f.read()
+
+          s = s.replace("$(TARGET_VENDOR_RAMDISK_OUT)", "$(TARGET_COPY_OUT_VENDOR_RAMDISK)")
+          s = s.replace("FILESYSTEM_TYPE_system=erofs", "FILESYSTEM_TYPE_system=ext4")
+          s = s.replace("FILESYSTEM_TYPE_vendor=erofs", "FILESYSTEM_TYPE_vendor=ext4")
+
+          with open("device.mk", "w") as f:
+              f.write(s)
+
+          with open("BoardConfig.mk", "r") as f:
+              bc = f.read()
+
+          bc = bc.replace("\nTARGET_KERNEL_CONFIG := A665L_defconfig", "\n# TARGET_KERNEL_CONFIG := A665L_defconfig")
+
+          fs_block = """BOARD_FLASH_BLOCK_SIZE := 262144 # (BOARD_KERNEL_PAGESIZE * 64)
+          BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := ext4
+          BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := ext4
+          BOARD_PRODUCTIMAGE_FILE_SYSTEM_TYPE := ext4
+          BOARD_SYSTEM_EXTIMAGE_FILE_SYSTEM_TYPE := ext4
+          BOARD_ODMIMAGE_FILE_SYSTEM_TYPE := ext4
+          BOARD_VENDOR_DLKMIMAGE_FILE_SYSTEM_TYPE := ext4
+
+          TARGET_COPY_OUT_VENDOR := vendor
+          TARGET_COPY_OUT_PRODUCT := product
+          TARGET_COPY_OUT_SYSTEM_EXT := system_ext
+          TARGET_COPY_OUT_ODM := odm
+          TARGET_COPY_OUT_VENDOR_DLKM := vendor_dlkm"""
+
+          if "BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE" not in bc:
+              bc = bc.replace("BOARD_FLASH_BLOCK_SIZE := 262144 # (BOARD_KERNEL_PAGESIZE * 64)", fs_block, 1)
+
+          broken_block = """BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
+          BUILD_BROKEN_DUP_RULES := true
+          BUILD_BROKEN_DUP_SYSPROP := true"""
+
+          if "BUILD_BROKEN_DUP_RULES" not in bc:
+              bc = bc.replace("BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true", broken_block, 1)
+
+          with open("BoardConfig.mk", "w") as f:
+              f.write(bc)
+          EOF
+
+      - name: Commit and Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add device.mk BoardConfig.mk
+          git diff --cached --quiet || (git commit -m "A665L: Fix vendor_ramdisk path and dynamic partition fs types" && git push)
