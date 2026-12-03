@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="config_screenBrightnessSettingMaximumFloat">1.0</dimen>
+    <dimen name="config_screenBrightnessSettingMinimumFloat">0.003921569</dimen>
+    <dimen name="quick_qs_offset_height">36.0dp</dimen>
+    <dimen name="quick_qs_total_height">164.0dp</dimen>
+    <dimen name="rounded_corner_radius">36.0dp</dimen>
+    <dimen name="status_bar_height_landscape">28.0dp</dimen>
+    <dimen name="status_bar_height_portrait">36.0dp</dimen>
+</resources>
