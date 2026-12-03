@@ -4,31 +4,6 @@
 //
 
 // Init scripts
-sh_binary {
-    name: "create_splloader_dual_slot_byname_path.sh",
-    src: "bin/create_splloader_dual_slot_byname_path.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "idlefast.sh",
-    src: "bin/idlefast.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "init.insmod.sh",
-    src: "bin/init.insmod.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "zramwb.sh",
-    src: "bin/zramwb.sh",
-    vendor: true,
-}
-
-// Init configuration files
 prebuilt_etc {
     name: "init.A665L.rc",
     src: "etc/init.A665L.rc",
@@ -85,9 +60,34 @@ prebuilt_etc {
     vendor: true,
 }
 
-// fstab
+// Fstab
 prebuilt_etc {
     name: "fstab.A665L",
     src: "etc/fstab.A665L",
+    vendor: true,
+}
+
+// Shell scripts
+sh_binary {
+    name: "create_splloader_dual_slot_byname_path.sh",
+    src: "bin/create_splloader_dual_slot_byname_path.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "idlefast.sh",
+    src: "bin/idlefast.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.insmod.sh",
+    src: "bin/init.insmod.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "zramwb.sh",
+    src: "bin/zramwb.sh",
     vendor: true,
 }
