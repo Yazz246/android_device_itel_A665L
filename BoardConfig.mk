@@ -116,8 +116,9 @@ BOARD_AVB_VENDOR_BOOT_ROLLBACK_INDEX_LOCATION := 1
 
 # VINTF
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
-# Aktifkan baris di bawah setelah file framework_compatibility_matrix.xml dibuat:
-# DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/framework_compatibility_matrix.xml
+DEVICE_ODM_MANIFEST_FILES += $(DEVICE_PATH)/odm_manifest.xml
+DEVICE_MATRIX_FILE += $(DEVICE_PATH)/compatibility_matrix.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/framework_compatibility_matrix.xml
 
 # Build Quirks
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
