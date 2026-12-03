@@ -5,30 +5,6 @@
 
 // Init scripts
 sh_binary {
-    name: "log_to_csv.sh",
-    src: "bin/log_to_csv.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "loading.sh",
-    src: "bin/loading.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "para.sh",
-    src: "bin/para.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "total.sh",
-    src: "bin/total.sh",
-    vendor: true,
-}
-
-sh_binary {
     name: "create_splloader_dual_slot_byname_path.sh",
     src: "bin/create_splloader_dual_slot_byname_path.sh",
     vendor: true,
