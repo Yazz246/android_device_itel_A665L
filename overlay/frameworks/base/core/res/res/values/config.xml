@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Layar & Kecerahan (itel A70 720x1612 @ 320dpi) -->
+    <integer name="config_screenBrightnessSettingMinimum">10</integer>
+    <integer name="config_screenBrightnessSettingMaximum">255</integer>
+    <integer name="config_screenBrightnessSettingDefault">102</integer>
+    <bool name="config_automatic_brightness_available">true</bool>
+
+    <!-- Manajemen Daya & Doze -->
+    <bool name="config_dozeAfterScreenOff">true</bool>
+    <bool name="config_enableAutoPowerModes">true</bool>
+    <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
+
+    <!-- Lokasi & Jaringan -->
+    <string name="config_networkLocationProviderPackageName" translatable="false">com.google.android.gms</string>
+    <string name="config_fusedLocationProviderPackageName" translatable="false">com.android.location.fused</string>
+    <string name="config_geocoderProviderPackageName" translatable="false">com.google.android.gms</string>
+    <string name="config_geofenceProviderPackageName" translatable="false">com.google.android.gms</string>
+</resources>
+                                                                                                   
