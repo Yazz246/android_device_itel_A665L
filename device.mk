@@ -23,13 +23,13 @@ PRODUCT_AAPT_PREF_CONFIG := xhdpi
 # Overlays
 PRODUCT_ENFORCE_RRO_TARGETS := *
 # Aktifkan baris di bawah setelah folder overlay/ dibuat:
-# DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
+DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
 
 # Aktifkan paket RRO setelah folder rro_overlays/ dibuat:
-# PRODUCT_PACKAGES += \
-#     BluetoothOverlay \
-#     TetheringOverlay \
-#     WifiOverlay
+PRODUCT_PACKAGES += \
+     BluetoothOverlay \
+     TetheringOverlay \
+     WifiOverlay
 
 # Boot Control HAL
 PRODUCT_PACKAGES += \
@@ -78,6 +78,7 @@ PRODUCT_PACKAGES += \
     fstab.A665L \
     init.A665L.rc \
     init.A665L.usb.rc \
+    init.cali.rc \
     init.ram.gms.rc \
     init.ram.native.rc \
     init.ram.rc \
