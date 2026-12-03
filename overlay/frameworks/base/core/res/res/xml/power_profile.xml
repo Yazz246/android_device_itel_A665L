@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device name="Android">
+    <item name="screen.on">82.1</item>
+    <item name="screen.full">368</item>
+    <item name="audio">22.83</item>
+    <item name="video">144.333</item>
+    <item name="camera.flashlight">2310</item>
+    <item name="camera.avg">244.857</item>
+    <item name="radio.active">170</item>
+    <item name="radio.scanning">5.4</item>
+    <item name="bluetooth.controller.idle">4.258</item>
+    <item name="bluetooth.controller.rx">62</item>
+    <item name="bluetooth.controller.tx">65.3</item>
+    <item name="bluetooth.controller.voltage">3300</item>
+    <array name="cpu.clusters.cores">
+        <value>4</value>
+        <value>4</value>
+    </array>
+    <array name="cpu.core_speeds.cluster0">
+        <value>768000</value>
+        <value>884000</value>
+        <value>1000000</value>
+        <value>1100000</value>
+        <value>1200000</value>
+    </array>
+    <array name="cpu.core_speeds.cluster1">
+        <value>768000</value>
+        <value>1050000</value>
+        <value>1225000</value>
+        <value>1400000</value>
+        <value>1500000</value>
+        <value>1600000</value>
+        <value>1800000</value>
+    </array>
+    <array name="cpu.core_power.cluster0">
+        <value>20.1</value>
+        <value>26</value>
+        <value>33.5</value>
+        <value>37</value>
+        <value>40.7</value>
+    </array>
+    <array name="cpu.core_power.cluster1">
+        <value>39.4</value>
+        <value>52.6</value>
+        <value>68.19</value>
+        <value>85.1</value>
+        <value>118.2</value>
+        <value>148.1</value>
+        <value>178.1</value>
+    </array>
+    <item name="cpu.suspend">2.25</item>
+    <item name="cpu.idle">16.189</item>
+    <item name="cpu.active">0</item>
+    <item name="cpu.cluster_power.cluster0">6.478</item>
+    <item name="cpu.cluster_power.cluster1">26.141</item>
+    <item name="battery.capacity">5000</item>
+    <item name="wifi.controller.idle">2.73</item>
+    <item name="wifi.controller.rx">52.2</item>
+    <item name="wifi.controller.tx">144</item>
+    <item name="wifi.controller.voltage">3300</item>
+    <item name="modem.controller.sleep">0</item>
+    <item name="modem.controller.idle">0.8</item>
+    <item name="modem.controller.rx">90</item>
+    <array name="modem.controller.tx">
+        <value>10</value>
+        <value>100</value>
+        <value>180</value>
+        <value>270</value>
+        <value>380</value>
+    </array>
+    <item name="modem.controller.voltage">3700</item>
+    <array name="gps.signalqualitybased">
+        <value>13.94</value>
+        <value>27.9</value>
+    </array>
+    <item name="gps.voltage">3700</item>
+</device>
