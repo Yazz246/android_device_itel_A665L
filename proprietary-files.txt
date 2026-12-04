@@ -543,9 +543,9 @@ vendor/lib64/hw/android.hardware.gnss@2.1-impl.so
 vendor/lib64/hw/gps.default.so
 
 # Health
-vendor/bin/hw/android.hardware.health-service.example
-vendor/etc/init/android.hardware.health-service.example.rc
-vendor/etc/vintf/manifest/android.hardware.health-service.example.xml
+#vendor/bin/hw/android.hardware.health-service.example
+#vendor/etc/init/android.hardware.health-service.example.rc
+#vendor/etc/vintf/manifest/android.hardware.health-service.example.xml
 
 # Local time
 vendor/lib/hw/local_time.default.so
@@ -646,9 +646,9 @@ vendor/lib/hw/thermal.default.so
 vendor/lib64/hw/thermal.default.so
 
 # USB
-vendor/bin/hw/android.hardware.usb-service.example
-vendor/etc/init/android.hardware.usb-service.example.rc
-vendor/etc/vintf/manifest/android.hardware.usb-service.example.xml
+#vendor/bin/hw/android.hardware.usb-service.example
+#vendor/etc/init/android.hardware.usb-service.example.rc
+#vendor/etc/vintf/manifest/android.hardware.usb-service.example.xml
 
 # Vibrator
 vendor/lib/hw/vibrator.default.so
