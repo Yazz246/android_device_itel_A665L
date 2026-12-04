@@ -1610,7 +1610,6 @@ vendor/etc/config.xml
 vendor/etc/cp_dump_info.xml
 vendor/etc/deviceidle.xml
 vendor/etc/dynamic_debug_config.xml
-vendor/etc/fstab.A665L
 vendor/etc/fstab.cali
 vendor/etc/fstab.charge_mode
 vendor/etc/fstab.enableswap
