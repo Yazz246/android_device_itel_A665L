@@ -1594,7 +1594,7 @@ vendor/etc/vintf/manifest/manifest_media_c2_V1_1_unisoc.xml
 vendor/etc/vintf/manifest/manifest_tneengine.xml
 vendor/etc/vintf/manifest/network-default.xml
 vendor/etc/vintf/manifest/power.stats-default.xml
-vendor/etc/vintf/manifest/soter_default.xml
+#vendor/etc/vintf/manifest/soter_default.xml
 vendor/etc/vintf/manifest/trusty-default.xml
 vendor/etc/vintf/manifest/vendor-fingerprintmmi-default.xml
 vendor/etc/vintf/manifest/vendor-log-default.xml
