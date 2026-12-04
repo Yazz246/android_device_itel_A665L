@@ -102,8 +102,8 @@ vendor/lib64/libbluetooth_audio_session.so
 vendor/lib64/libbluetooth_audio_session_aidl.so
 
 # Broadcast radio
-vendor/lib/hw/android.hardware.broadcastradio@1.0-impl.so
-vendor/lib64/hw/android.hardware.broadcastradio@1.0-impl.so
+#vendor/lib/hw/android.hardware.broadcastradio@1.0-impl.so
+#vendor/lib64/hw/android.hardware.broadcastradio@1.0-impl.so
 
 # Camera
 odm/lib/hw/camera.sp9863a.so
@@ -1113,7 +1113,7 @@ vendor/bin/hw/vendor.sprd.hardware.gnss@2.2-service
 vendor/bin/hw/vendor.sprd.hardware.log-service
 vendor/bin/hw/vendor.sprd.hardware.network-service
 vendor/bin/hw/vendor.sprd.hardware.oemlock-service
-vendor/bin/hw/vendor.sprd.hardware.soter-service
+#vendor/bin/hw/vendor.sprd.hardware.soter-service
 vendor/bin/hw/vendor.sprd.hardware.trusty-service
 vendor/bin/hw/vendor.sprd.hardware.wcn@1.0-service
 vendor/bin/hw/vendor.tne@1.0-service
@@ -1244,7 +1244,7 @@ vendor/etc/init/power.stats-default.rc
 vendor/etc/init/refnotify.rc
 vendor/etc/init/rpmbserver.rc
 vendor/etc/init/slogmodem_vendor.rc
-vendor/etc/init/soter-default.rc
+#vendor/etc/init/soter-default.rc
 vendor/etc/init/srtd.rc
 vendor/etc/init/storageproxyd_androidr_transsion.rc
 vendor/etc/init/systemDebuggerd.rc
