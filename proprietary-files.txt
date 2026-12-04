@@ -639,7 +639,7 @@ vendor/lib64/libsensorlistcfg.so
 vendor/etc/sensors/hals.conf
 
 # Soter
-system_ext/app/SoterService/SoterService.apk
+#system_ext/app/SoterService/SoterService.apk
 
 # Thermal
 vendor/lib/hw/thermal.default.so
